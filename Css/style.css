@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Open+Sans:wght@300;400;600&display=swap');
+
+@import url("Components/container.css");
+@import url("Components/Bijoux.css");
+@import url("Components/Bouton.css");
+@import url("Components/Banner.css");
+@import url("Components/card.css");
+@import url("Components/newsletter.css");
+
+
+body {
+	font-family: 'Open Sans', sans-serif;
+	font-size: 18px; 
+    margin: 0px;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    }
+
+    a{
+    	 text-decoration: none;
+    }
